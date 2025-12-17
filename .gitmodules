@@ -1,3 +1,6 @@
 [submodule "tcFFT"]
 	path = tcFFT
 	url = https://github.com/rox906/tcFFT.git
+[submodule "mlir-aie"]
+	path = mlir-aie
+	url = https://github.com/Xilinx/mlir-aie.git
